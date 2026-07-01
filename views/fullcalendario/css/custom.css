@@ -1,0 +1,19 @@
+.fc-event-custom {
+  background-color: #3788d8;
+  border-radius:4px;
+  padding: 4px 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* bolinha opcional */
+.fc-dot {
+  background: #ffffff;
+}
+
+/* texto */
+.fc-time,
+.fc-title {
+  color: #ffffff;
+}

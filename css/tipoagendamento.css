@@ -1,0 +1,132 @@
+/* ===========================
+   TELA DE AGENDAMENTOS
+=========================== */
+
+body{
+    background:#F8F9FC;
+    font-family: "Nunito", sans-serif;
+}
+
+/* Centralização da tela */
+.container{
+    min-height:100vh;
+}
+
+/* Card */
+.card-agenda{
+    border:none;
+    border-radius:18px;
+    background:#fff;
+    box-shadow:0 .15rem 1.75rem rgba(58,59,69,.12);
+    transition:all .35s ease;
+    overflow:hidden;
+    cursor:pointer;
+    position:relative;
+}
+
+/* Barra superior */
+.card-agenda::before{
+    content:"";
+    display:block;
+    width:100%;
+    height:6px;
+    background:#4e73df;
+}
+
+/* Hover */
+.card-agenda:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 1rem 2rem rgba(0,0,0,.18);
+}
+
+/* Ícones */
+.icon-agenda{
+    font-size:60px;
+    margin-bottom:15px;
+    transition:all .35s ease;
+}
+
+/* Animação do ícone */
+.card-agenda:hover .icon-agenda{
+    transform:scale(1.15) rotate(-8deg);
+}
+
+/* Título */
+.card-agenda h5{
+    margin-top:10px;
+    font-weight:700;
+    color:#3A3B45;
+    line-height:1.4;
+}
+
+/* Texto */
+.card-agenda p{
+    color:#858796;
+    font-size:.9rem;
+}
+
+/* Links */
+a.text-decoration-none{
+    color:inherit;
+}
+
+a.text-decoration-none:hover{
+    color:inherit;
+}
+
+/* Cabeçalho */
+.titulo-agenda{
+    margin-bottom:45px;
+}
+
+.titulo-agenda h2{
+    font-weight:700;
+    color:#3A3B45;
+}
+
+.titulo-agenda p{
+    color:#858796;
+    margin-top:10px;
+}
+
+/* Espaçamento dos cards */
+.card-agenda .card-body{
+    padding:2rem;
+}
+
+/* Responsividade */
+@media (max-width:991px){
+
+    .card-agenda{
+        margin-bottom:20px;
+    }
+
+    .icon-agenda{
+        font-size:50px;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .titulo-agenda{
+        margin-bottom:30px;
+    }
+
+    .card-agenda h5{
+        font-size:18px;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .icon-agenda{
+        font-size:45px;
+    }
+
+    .card-agenda{
+        border-radius:15px;
+    }
+
+}
