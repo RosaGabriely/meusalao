@@ -1,12 +1,12 @@
 <?php
-include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/config/conexao.php");
+include_once(__DIR__ . "/../../config/conexao.php");
 
 if (isset($_GET['excluir'])) {
-    $idC = intval($_GET['excluir']);
+    $idP = intval($_GET['excluir']);
 
-    $sqlExcluir = "DELETE FROM clientes WHERE idclientes = $idC";
+    $sqlExcluir = "DELETE FROM profissionais WHERE idprofissionais = $idP";
     if ($conexao->query($sqlExcluir)) {
-        header("Location: ?pg=pglistacliente&msg=excluido");
+        header("Location: ?pg=pglistaprofissional&msg=excluido");
         exit;
     } else {
         echo "Erro ao excluir: " . $conexao->error;
@@ -14,7 +14,8 @@ if (isset($_GET['excluir'])) {
 }
 
 //consulta SQL
-$sql = "SELECT idclientes, nomecliente, cpf, telefone, email, datanascimento, sexo, observacao FROM clientes";
+$sql = "SELECT idprofissionais, nomeprof, cnpjcpf, telefoneprof, emailprof, datanascimentoprof, sexoprof, 
+observacaoprof, experiencia, especialidade FROM profissionais";
 $result = $conexao->query($sql);
 
 //verifica erro na consulta
@@ -31,19 +32,20 @@ $temDados = $result->num_rows > 0;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Clientes</title>
+    <title>Lista de Profissioanais</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
 </head>
 
 <body class="bg-light">
     <div class="container-fluid">
         <div class="card shadow">
-            <div class="card-header text-white" style="background-color: #0d1b2a;">
-                <h4 class="mb-0">Lista de Clientes
-                    <a href="?pg=pgcadastrocliente" class="btn btn-primary float-end ">
+            <div class="card-header text-white" style="background-color: #000000;">
+                <h4 class="mb-0">Lista de Profissionais
+                    <a href="?pg=pgcadastroprofissional" class="btn btn-primary float-end" style="background-color: #14213d;">
                         <i class="bi bi-plus-circle"></i>
-                        Novo Cadastro</a>
+                        Cadastrar Profissional</a>
                 </h4>
             </div>
             <div class="card-body">
@@ -62,20 +64,18 @@ $temDados = $result->num_rows > 0;
                             <?php while ($row = $result->fetch_assoc()): ?>
 
                                 <tr>
-                                    <td><?= $row['idclientes'] ?></td>
-                                    <td><?= htmlspecialchars($row['nomecliente']) ?></td>
-                                    <td><?= htmlspecialchars($row['telefone']) ?></td>
-                                    <td><?= htmlspecialchars($row['cpf']) ?></td>
+                                    <td><?= $row['idprofissionais'] ?></td>
+                                    <td><?= htmlspecialchars($row['nomeprof']) ?></td>
+                                    <td><?= htmlspecialchars($row['telefoneprof']) ?></td>
+                                    <td><?= htmlspecialchars($row['cnpjcpf']) ?></td>
                                     <td>
 
-                                        <a href="?pg=pgeditarcliente&idclientes=<?= $row['idclientes'] ?>" class="btn btn-success btn-sm">
+                                        <a href="?pg=pgeditarprofissional&idprofissionais=<?= $row['idprofissionais'] ?>" class="btn btn-success btn-sm">
                                             <i class="bi bi-highlighter"></i>
                                             Editar</a>
-                                        <a href="?pg=pglistacliente&excluir=<?= $row['idclientes'] ?>" class="btn btn-sm btn-danger" onclick="return confirm('Tem certeza que deseja excluir?');">
+                                        <a href="?pg=pglistaprofissional&excluir=<?= $row['idprofissionais'] ?>" class="btn btn-sm btn-danger" onclick="return confirm('Tem certeza que deseja excluir?');">
                                             <i class="bi bi-trash3"></i>
-                                            Excluir
-
-                                        </a>
+                                            Excluir</a>
 
                                     </td>
                                 </tr>
@@ -92,4 +92,3 @@ $temDados = $result->num_rows > 0;
     </div>
     </div>
 </body>
-</html>

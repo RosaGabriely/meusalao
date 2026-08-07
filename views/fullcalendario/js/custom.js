@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function () {
     dayMaxEvents: true,
 
     //buscar os eventos do banco
-    events: 'public/listas/listaAgendas.php',
+    events: '/meusalao/views/agendas/listaagenda.php',
 
     //formato do horário do evento (24h)
     eventTimeFormat: {
@@ -60,21 +60,25 @@ document.addEventListener('DOMContentLoaded', function () {
     //personalizar como o evento aparece na tela
     eventContent: function (arg) {
 
-      let inicio = arg.event.start.toLocaleTimeString('pt-BR', {
-        hour: '2-digit',
-        minute: '2-digit'
-      });
+    let cliente = arg.event.extendedProps.cliente;
+    let servico = arg.event.extendedProps.servico;
 
-      return {
+    return {
         html: `
-            <div class="fc-event-custom">
-                <span class="fc-dot"></span>
-                <span class="fc-time">${inicio}</span>
-                <span class="fc-title">${arg.event.title}</span>
+        <div class="cal-card status-${arg.event.extendedProps.status}">
+            
+            <div class="info">
+                <div class="name">${cliente}</div>
+                <div class="service">${servico}</div>
             </div>
+
+            <div class="dot"></div>
+        </div>
         `
-      };
+    };
     },
+
+
 
     // identificar o clique do usuario sobre o evento
     eventClick: function (info) {
@@ -269,7 +273,7 @@ function cancelarAgendamento() {
   if (confirm("Tem certeza que deseja EXCLUIR este agendamento definitivamente?")) {
 
     // Redireciona direto para o arquivo PHP de exclusão passando o ID
-    window.location.href = "/projRosa/includes/acoes/agendamentos/excluirAgendamento.php?id=" + id;
+    window.location.href = "/meusalao/actions/agendamentos/excluirAgendamento.php?id=" + id;
   }
 }
 
@@ -279,6 +283,6 @@ function concluirAgendamento() {
 
   if (confirm("Confirmar conclusão deste atendimento?")) {
     // Redireciona para um PHP que marca como concluído
-    window.location.href = "/projRosa/includes/acoes/agendamentos/concluirAgendamento.php?id=" + id;
+    window.location.href = "/meusalao/actions/agendamentos/concluirAgendamento.php?id=" + id;
   }
 }

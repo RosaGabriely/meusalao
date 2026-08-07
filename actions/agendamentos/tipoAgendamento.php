@@ -37,7 +37,24 @@
         <!-- Cards -->
         <div class="row justify-content-center g-4">
 
-            <!-- Agendar -->
+            <!-- Calendário -->
+            <div class="col-lg-3 col-md-6">
+                <a href="?pg=pgcalendario" class="text-decoration-none">
+                    <div class="card card-agenda">
+                        <div class="card-body text-center">
+                            <i class="bi bi-calendar3 icon-agenda text-primary"></i>
+                            <h5>
+                                Ver<br>Calendário
+                            </h5>
+                            <p class="mb-0">
+                                Visualizar agenda completa.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Agendar
             <div class="col-lg-3 col-md-6">
                 <a href="?pg=pgagendar" class="text-decoration-none">
 
@@ -60,7 +77,7 @@
                     </div>
 
                 </a>
-            </div>
+            </div> -->
 
             <!-- Pendentes -->
             <div class="col-lg-3 col-md-6">
@@ -112,30 +129,6 @@
                 </a>
             </div>
 
-            <!-- Calendário -->
-            <div class="col-lg-3 col-md-6">
-                <a href="?pg=pgcalendario" class="text-decoration-none">
-
-                    <div class="card card-agenda">
-
-                        <div class="card-body text-center">
-
-                            <i class="bi bi-calendar3 icon-agenda text-primary"></i>
-
-                            <h5>
-                                Ver<br>Calendário
-                            </h5>
-
-                            <p class="mb-0">
-                                Visualizar agenda completa.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </a>
-            </div>
 
         </div>
 

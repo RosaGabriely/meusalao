@@ -1,5 +1,5 @@
  <?php
-include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/config/conexao.php");
+include_once(__DIR__ . "/../../config/conexao.php");
 
 // recebendo os dados do formulário
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
@@ -45,9 +45,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (mysqli_query($conexao, $sqlA)) {
 
         if (empty($idagendamentos)) {
-            header("Location: ../../../index.php?pg=pgcalendario&status=novo");
+            header("Location: /meusalao/?pg=pgcalendario&status=novo");
         } else {
-            header("Location: ../../../index.php?pg=pgcalendario&status=editado");
+            header("Location: /meusalao/?pg=pgcalendario&status=editado");
         }
         exit;
 

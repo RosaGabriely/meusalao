@@ -1,6 +1,6 @@
 <?php
 //para edição
-include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/config/conexao.php");
+include_once(__DIR__ . "/../../config/conexao.php");
 
 //busca os serviços para o select Serviços:
 $query_servicos = "SELECT nomeservico FROM servicos ORDER BY nomeservico ASC";
@@ -58,7 +58,7 @@ if (isset($_GET['idagendamentos'])) {
             </div>
 
             <div class="modal-body">
-                <form action="includes/acoes/agendamentos/salvarAgendamento.php" method="POST">
+                <form action="actions/agendamentos/salvarAgendamento.php" method="POST">
                     <input type="hidden" name="idagendamentos" id="idagendamentos">
                     <input type="hidden" name="data" id="data_cad">
 

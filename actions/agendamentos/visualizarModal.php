@@ -1,5 +1,5 @@
 <?php
-include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/includes/acoes/agendamentos/visualizarModal.php");
+include_once(__DIR__ . "/../../actions/agendamentos/visualizarModal.php");
 ?>
 
 
@@ -21,7 +21,7 @@ include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/includes/acoes/agendamentos/
             </div>
 
             <div class="modal-body">
-                <form action="includes/acoes/agendamentos/salvarAgendamento.php" method="POST">
+                <form action="actions/agendamentos/salvarAgendamento.php" method="POST">
                     <input type="hidden" name="idagendamentos" id="idagendamentos">
                     <input type="hidden" name="data" id="data_cad">
 

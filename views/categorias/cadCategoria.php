@@ -1,6 +1,6 @@
 <?php
 //para edição
-include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/config/conexao.php");
+include_once(__DIR__ . "/../../config/conexao.php");
 
 //array que vai armazenar os dados do serviço, caso seja feita a edição
 $categoria = [
@@ -52,7 +52,7 @@ if (isset($_GET['idcategoria'])) {
                             </h5>
                         </div>
                         <div class="card-body">
-                            <form action="includes/acoes/categoria/salvarCategoria.php" method="POST">
+                            <form action="actions/categoria/salvarCategoria.php" method="POST">
                                 <input type="hidden" name="idcategoria" value="<?= $categoria['idcategoria'] ?>">
 
                                 <div class="mb-3">

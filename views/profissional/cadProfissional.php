@@ -1,6 +1,6 @@
 <?php
 //para edição
-include_once($_SERVER['DOCUMENT_ROOT'] . "/projRosa/config/conexao.php");
+include_once(__DIR__ . "/../../config/conexao.php");
 
 
 //array que vai armazenar os dados do cliente, caso seja feita a edição
@@ -59,7 +59,7 @@ if (isset($_GET['idprofissionais'])) {
             </div>
 
             <div class="card-body">
-                <form action="includes/acoes/profissional/salvarProfissional.php" method="POST">
+                <form action="actions/profissional/salvarProfissional.php" method="POST">
                     <input type="hidden" name="idprofissionais" value="<?= $profissional['idprofissionais'] ?>">
 
                     <div class="row g-3">

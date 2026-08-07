@@ -1,0 +1,46 @@
+/* INPUT GRANDE MODERNO */
+.form-big {
+    height: 48px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    padding: 10px 14px;
+    font-size: 14px;
+    transition: .2s;
+    background: #fff;
+}
+
+/* FOCO BONITO */
+.form-big:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99,102,241,.15);
+}
+
+/* LABEL MAIS CLEAN */
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* CARD MAIS MODERNO */
+.shadow-xl {
+    box-shadow: 0 15px 40px rgba(0,0,0,.12);
+}
+
+/* BOTÃO SALVAR MAIS BONITO */
+.btn-save {
+    background: linear-gradient(135deg,#4f46e5,#6366f1);
+    border: none;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-save:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(79,70,229,.3);
+}
+
+.container-fluid {
+    max-width: 1800px;
+    margin: 0 auto;
+}

@@ -5,3 +5,98 @@
 .fc {
     max-width: 100%;
 }
+
+/* ===== CALENDÁRIO BASE ===== */
+#calendar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.08);
+}
+
+/* ===== CARD BASE ===== */
+.cal-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-radius: 12px;
+    transition: .2s ease;
+    cursor: pointer;
+    border-left: 4px solid transparent;
+}
+
+/* HOVER */
+.cal-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.10);
+}
+
+/* TEXTO */
+.info .name {
+    font-size: 12px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.info .service {
+    font-size: 11px;
+    color: #6b7280;
+}
+
+/* BOLINHA STATUS */
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+/* ===== CORES MODERNAS (FUNDO CLARO) ===== */
+
+/* AGENDADO */
+.status-Agendado {
+    background: #eff6ff;
+    border-left-color: #3b82f6;
+}
+.status-Agendado .dot {
+    background: #3b82f6;
+}
+
+/* CONCLUÍDO */
+.status-Concluído {
+    background: #ecfdf5;
+    border-left-color: #10b981;
+}
+.status-Concluído .dot {
+    background: #10b981;
+}
+
+/* CANCELADO */
+.status-Cancelado {
+    background: #fef2f2;
+    border-left-color: #ef4444;
+}
+.status-Cancelado .dot {
+    background: #ef4444;
+}
+
+/* REAGENDADO */
+.status-Reagendado {
+    background: #fffbeb;
+    border-left-color: #f59e0b;
+}
+.status-Reagendado .dot {
+    background: #f59e0b;
+}
+
+/* DIA ATUAL */
+.fc-day-today {
+    background: #eef2ff !important;
+}
+
+/* HEADER CLEAN */
+.fc-toolbar-title {
+    font-size: 22px !important;
+    font-weight: 700;
+    color: #111827;
+}

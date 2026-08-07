@@ -37,7 +37,7 @@ include_once('includes/layout/header.php');
 
 
                     case 'pgcadastrocliente':
-                        include_once("views/cadastros/cadCliente.php");
+                        include_once("views/clientes/cadCliente.php");
                         break;
 
                     case 'pglistacliente':
@@ -69,7 +69,7 @@ include_once('includes/layout/header.php');
                         break;
 
                     case 'pgeditarservicos':
-                        include_once("includes/acoes/servicos/editarServico.php");
+                        include_once("actions/servicos/editarServico.php");
                         break;
 
                     case 'pgcalendario':
@@ -93,7 +93,7 @@ include_once('includes/layout/header.php');
                         break;
 
                     case 'pgeditarcategoria':
-                        include_once("includes/acoes/categoria/editarCategoria.php");
+                        include_once("actions/categoria/editarCategoria.php");
                         break;
 
                     case 'pgdashboard':
